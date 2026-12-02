@@ -207,6 +207,7 @@ AI devtools are the agents, editors and assistants that help a developer write, 
 - [Container Use](https://github.com/dagger/container-use) - Gives each coding agent its own container and git branch to work in.
 - [Nimbalyst](https://github.com/nimbalyst/nimbalyst) - Visual workspace that runs coding agents in worktrees, with diff review and a kanban.
 - [opcode](https://github.com/winfunc/opcode) - Desktop GUI for Claude Code sessions, custom agents and usage tracking.
+- [Sandscale](https://sandscale.dev) - Gives each coding agent its own Firecracker microVM to run code and commands.
 - [Sculptor](https://github.com/imbue-ai/sculptor) - Desktop app from Imbue that runs coding agents in parallel.
 - [Superset](https://github.com/superset-sh/superset) - Workspace that runs CLI agents with terminals, code review and browser previews.
 - [Vibe Kanban](https://github.com/BloopAI/vibe-kanban) - Kanban board that hands tasks to coding agents and collects their work for review.
