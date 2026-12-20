@@ -177,6 +177,7 @@ AI devtools are the agents, editors and assistants that help a developer write, 
 - [Claude Context](https://github.com/zilliztech/claude-context) - MCP server for semantic code search across a whole codebase.
 - [code2prompt](https://github.com/mufeedvh/code2prompt) - CLI that turns a codebase into one LLM prompt with a source tree and templates.
 - [gitingest](https://github.com/coderamp-labs/gitingest) - Turns any Git repository into a prompt-friendly text digest.
+- [ReMynd](https://remyndai.com) - macOS desktop app that gives your computer local photographic memory for you and your AI agents. Captures focused windows and runs local audio transcription on your Mac, stored on your computer by default.
 - [Repomix](https://github.com/yamadashy/repomix) - Packs a repository into one AI-friendly file, with token counts.
 - [Serena](https://github.com/oraios/serena) - MCP toolkit that gives agents semantic code retrieval and editing through language servers.
 - [Sourcebot](https://github.com/sourcebot-dev/sourcebot) - Self-hosted code search with an agent that answers questions about your code.
